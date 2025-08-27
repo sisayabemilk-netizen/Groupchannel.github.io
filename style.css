@@ -1,0 +1,131 @@
+/* Body & Background */
+body {
+  font-family: Arial, sans-serif;
+  background: #0d1117;
+  color: #e6f1ff;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Background Animation (Telegram logo moving) */
+.bg-animation {
+  position: fixed;
+  top:0; left:0; right:0; bottom:0;
+  background: url('https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg') repeat;
+  background-size: 120px 120px;
+  animation: moveBg 60s linear infinite;
+  opacity: 0.05;
+  z-index: -1;
+}
+@keyframes moveBg { from {background-position:0 0;} to {background-position:1000px 1000px;} }
+
+/* Header */
+header {
+  text-align: center;
+  padding: 20px;
+  background: #161b22;
+}
+header h1 { margin: 0; color: #7c5cff; }
+header p { color: #9bb0c9; }
+
+/* Top Green Payment Box */
+.top-payment-box {
+  background-color: #00c853;
+  color: #fff;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 0 0 10px 10px;
+  margin-bottom: 10px;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+  gap: 10px;
+}
+.tab-btn {
+  padding: 10px 20px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  background: #1b1f33;
+  color: #e6f1ff;
+  transition: all 0.3s ease;
+}
+.tab-btn.active, .tab-btn:hover {
+  background: linear-gradient(90deg, #7c5cff, #00c2ff);
+  color: #fff;
+}
+
+/* Main & Tabs Content */
+main { display: flex; justify-content: center; padding: 20px; }
+.tab-content { display: none; width: 350px; }
+.tab-content.active { display: block; }
+
+/* Card */
+.card {
+  background: #161b22;
+  padding: 20px;
+  border-radius: 12px;
+}
+.card h2 { color: #7c5cff; margin-top: 0; }
+.top-note { color: #00c2ff; font-weight: bold; margin-bottom: 10px; }
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #1b2a3d;
+  background: #0b1220;
+  color: #e6f1ff;
+}
+textarea { resize: vertical; }
+label { display: block; margin-top: 10px; }
+
+/* Buttons */
+.btn.gradient {
+  width: 100%;
+  padding: 12px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(90deg, #7c5cff, #00c2ff);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.1s ease;
+}
+.btn.gradient:hover { transform: translateY(-2px); }
+
+/* Support Buttons */
+.support-buttons, .support-contact { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+
+/* Form warnings */
+.form-warning { color: #ff4d4d; margin-top: 10px; font-size: 0.9em; }
+
+/* Order & Feedback Status (centered & small logo) */
+.order-status, .feedback-status {
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 8px;
+  background: #1b2a3d;
+  color: #00ff88;
+  font-weight: bold;
+  display: none;
+  text-align: center;
+}
+.order-status img, .feedback-status img {
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+/* Footer */
+footer { text-align: center; padding: 10px; background: #161b22; color: #9bb0c9; }

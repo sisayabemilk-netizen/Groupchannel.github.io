@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telegram Escrow - Telebirr</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-animation"></div>
+
+<header>
+    <h1>Telegram Group/Channel Escrow</h1>
+    <p>Safe 3-person escrow system</p>
+</header>
+
+<!-- Top Green Payment Box -->
+<div class="top-payment-box">
+  Payment Method: Telebirr <strong>0911357800</strong> (Yafet)
+</div>
+
+<nav class="tabs">
+    <button class="tab-btn active" data-tab="buyerTab">Buyer</button>
+    <button class="tab-btn" data-tab="sellerTab">Seller</button>
+    <button class="tab-btn" data-tab="supportTab">Support</button>
+    <button class="tab-btn" data-tab="feedbackTab">Feedback</button>
+</nav>
+
+<main>
+<!-- Buyer Tab -->
+<section id="buyerTab" class="tab-content active">
+  <div class="card">
+    <h2>Buyer Form</h2>
+    <p class="top-note">Note: Only 10% fee for DOV per order.</p>
+    <form id="buyerForm" enctype="multipart/form-data">
+      <input type="text" name="buyer" placeholder="Your Telegram username" required>
+      <input type="text" name="seller" placeholder="Seller Telegram username" required>
+      <input type="text" name="groupLink" placeholder="Group/Channel Link" required>
+      <input type="number" name="amount" placeholder="Amount (ETB)" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <label>Upload proof screenshot (optional)</label>
+      <input type="file" name="proofFile" accept="image/*">
+      <textarea name="proofText" placeholder="Additional proof or comments"></textarea>
+      <button type="submit" class="btn gradient">Submit Order</button>
+    </form>
+    <div class="form-warning">⚠️ Don't give the owner DOV before accepting your order.</div>
+    <div class="order-status" id="buyerStatus"></div>
+  </div>
+</section>
+
+<!-- Seller Tab -->
+<section id="sellerTab" class="tab-content">
+  <div class="card">
+    <h2>Seller Form</h2>
+    <p class="top-note">Note: Only 10% fee for DOV per order.</p>
+    <form id="sellerForm">
+      <input type="text" name="seller" placeholder="Your Telegram username" required>
+      <input type="text" name="buyer" placeholder="Buyer Telegram username" required>
+      <input type="text" name="link" placeholder="Group/Channel Invite Link" required>
+      <textarea name="proof" placeholder="Delivery Proof (text or URL)"></textarea>
+      <div class="support-contact">
+        <p>"Contact dov to join the group or the channel.✅:/p>
+        <a href="https://t.me/ab_e_n_i" target="_blank" class="btn gradient">@ab_e_n_i</a>
+        <a href="https://t.me/melek_sis21" target="_blank" class="btn gradient">@melek_sis21</a>
+      </div>
+      <button type="submit" class="btn gradient">Submit Delivery</button>
+    </form>
+    <div class="form-warning">⚠️ Don't give the owner DOV before accepting your order.</div>
+    <div class="order-status" id="sellerStatus"></div>
+  </div>
+</section>
+
+<!-- Support Tab -->
+<section id="supportTab" class="tab-content">
+  <div class="card">
+    <h2>Contact Support</h2>
+    <p>Click a button to contact a support user:</p>
+    <div class="support-buttons">
+      <a href="https://t.me/ab_e_n_i" target="_blank" class="btn gradient">@ab_e_n_i</a>
+      <a href="https://t.me/melek_sis21" target="_blank" class="btn gradient">@melek_sis21</a>
+    </div>
+  </div>
+</section>
+
+<!-- Feedback Tab -->
+<section id="feedbackTab" class="tab-content">
+  <div class="card">
+    <h2>Send Feedback (Optional)</h2>
+    <form id="feedbackForm">
+      <input type="text" name="username" placeholder="Your Telegram username" required>
+      <textarea name="message" placeholder="Your feedback here..." required></textarea>
+      <button type="submit" class="btn gradient">Send Feedback</button>
+    </form>
+    <div class="feedback-status" id="feedbackStatus"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2025 Safe Telegram dov</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
